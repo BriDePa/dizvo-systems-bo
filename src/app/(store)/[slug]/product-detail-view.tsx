@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react"
 import Link from "next/link"
+import { ShieldCheck } from "lucide-react"
 import { useRecentlyViewedStore } from "@/store/recently-viewed"
 import { RecentlyViewed } from "@/components/products/recently-viewed"
 import { StarRating } from "@/components/products/star-rating"
@@ -182,6 +183,14 @@ export function ProductDetailView({
               </>
             )}
           </div>
+
+          {/* Insignia destacada de garantía de 2 años */}
+          {product.tags.includes("garantia-2-anos") && (
+            <div className="mt-3.5 flex items-center gap-2 rounded-xl bg-emerald-50 border border-emerald-200/90 px-3.5 py-2 text-xs sm:text-sm font-semibold text-emerald-950 w-fit">
+              <ShieldCheck className="h-4 w-4 text-emerald-600 shrink-0" />
+              <span>Garantía Oficial de 2 Años de Fábrica</span>
+            </div>
+          )}
 
           <p className="mt-3 text-sm text-muted-foreground leading-relaxed">
             {product.description}
