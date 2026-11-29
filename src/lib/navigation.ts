@@ -24,6 +24,7 @@ export const accountLinks: NavItem[] = [
 ]
 
 export const infoLinks: NavItem[] = [
+  { name: "Verificar Garantía", href: "/garantia" },
   { name: "Marcas", href: "/brands" },
   { name: "Nosotros", href: "/about" },
   { name: "Contacto", href: "/contact" },

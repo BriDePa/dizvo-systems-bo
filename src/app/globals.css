@@ -264,3 +264,39 @@
 .blog-body th {
   @apply bg-muted font-semibold;
 }
+
+/* ==========================================================================
+   ESTILOS DE IMPRESIÓN OFICIAL PARA CONSTANCIA DE GARANTÍA
+   Oculta cabecera, pie de página, menús y formularios al imprimir o guardar en PDF
+   ========================================================================== */
+@media print {
+  header,
+  footer,
+  aside,
+  nav,
+  .announcement-bar,
+  #main-content > a,
+  [data-slot="sheet-trigger"] {
+    display: none !important;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    overflow: visible !important;
+  }
+
+  main#main-content {
+    overflow: visible !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  #printable-warranty-certificate {
+    box-shadow: none !important;
+    margin: 0 !important;
+    border: 2px solid #1f2937 !important;
+    page-break-inside: avoid;
+  }
+}

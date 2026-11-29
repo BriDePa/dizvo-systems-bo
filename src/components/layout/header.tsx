@@ -158,6 +158,12 @@ export function Header({ categories = [] }: HeaderProps) {
                 {item.name}
               </Link>
             ))}
+            <Link
+              href="/garantia"
+              className="text-sm font-semibold text-primary transition-colors hover:text-primary/80"
+            >
+              Garantías (S/N)
+            </Link>
           </nav>
 
           {/* Actions */}

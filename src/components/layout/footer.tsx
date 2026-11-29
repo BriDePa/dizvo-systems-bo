@@ -43,6 +43,7 @@ const footerLinks = {
     { name: "Marcas", href: "/brands" },
   ],
   company: [
+    { name: "Verificación de Garantía (S/N)", href: "/garantia" },
     { name: "Nosotros", href: "/about" },
     { name: "Contacto", href: "/contact" },
     { name: "Preguntas Frecuentes", href: "/faq" },
