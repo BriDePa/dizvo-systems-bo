@@ -14,7 +14,7 @@ export const siteConfig = {
   announcement: "¡Envíos a todo el país y entregas personales en puntos acordados! Consulta por WhatsApp al 65991669.",
 
   // URLs
-  url: process.env.NEXT_PUBLIC_BASE_URL ?? "http://localhost:3000",
+  url: process.env.NEXT_PUBLIC_BASE_URL ?? "https://dizvo-systems-bo.vercel.app",
 
   // Contacto y WhatsApp
   contact: {

@@ -107,19 +107,26 @@ export function WarrantyChecker({ initialSerials, sampleRecords }: WarrantyCheck
         >
           {/* Cabecera del certificado */}
           <div className="bg-gradient-to-r from-emerald-600 to-teal-700 px-6 py-5 text-white flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 print:bg-none print:bg-white print:text-black print:border-b-2 print:border-neutral-800 print:p-4">
-            <div>
-              <div className="flex items-center gap-2">
-                <ShieldCheck className="h-6 w-6 text-emerald-200 shrink-0 print:text-neutral-800" />
-                <span className="text-xs uppercase font-extrabold tracking-widest text-emerald-100 print:text-neutral-800">
-                  {siteConfig.name} — SERVICIO DE VERIFICACIÓN TÉCNICA OFICIAL
-                </span>
+            <div className="flex items-center gap-4">
+              <img
+                src="/images/dizvo-logo.png"
+                alt={siteConfig.name}
+                className="hidden print:block h-12 w-auto object-contain"
+              />
+              <div>
+                <div className="flex items-center gap-2">
+                  <ShieldCheck className="h-6 w-6 text-emerald-200 shrink-0 print:hidden" />
+                  <span className="text-xs uppercase font-extrabold tracking-widest text-emerald-100 print:text-neutral-800">
+                    {siteConfig.name} — SERVICIO DE VERIFICACIÓN TÉCNICA OFICIAL
+                  </span>
+                </div>
+                <h2 className="mt-1 text-lg sm:text-2xl font-bold tracking-tight print:text-xl print:text-black">
+                  Constancia Oficial de Vigencia de Garantía Técnica
+                </h2>
+                <p className="text-xs text-emerald-100/90 print:text-neutral-600 mt-0.5">
+                  Emisión digital de verificación individual por accesorio y número de serie
+                </p>
               </div>
-              <h2 className="mt-1 text-lg sm:text-2xl font-bold tracking-tight print:text-xl print:text-black">
-                Constancia Oficial de Vigencia de Garantía Técnica
-              </h2>
-              <p className="text-xs text-emerald-100/90 print:text-neutral-600 mt-0.5">
-                Emisión digital de verificación individual por accesorio y número de serie
-              </p>
             </div>
             <div className="inline-flex items-center gap-2 rounded-full bg-white/20 backdrop-blur px-3.5 py-1.5 text-xs sm:text-sm font-extrabold text-white shrink-0 w-fit print:border print:border-emerald-700 print:text-emerald-800 print:bg-emerald-50">
               <CheckCircle2 className="h-4 w-4 text-emerald-200 print:text-emerald-700" />
@@ -364,8 +371,9 @@ export function WarrantyChecker({ initialSerials, sampleRecords }: WarrantyCheck
                 </p>
               </div>
               <div className="flex flex-col items-center justify-end text-center">
-                <div className="w-48 border-b-2 border-neutral-700 mb-2"></div>
-                <p className="font-bold text-neutral-800">Departamento Técnico y Garantías</p>
+                <div className="w-56 border-b-2 border-neutral-700 mb-2"></div>
+                <p className="font-bold text-neutral-900">Deymar Brian Patty Montoya</p>
+                <p className="font-semibold text-neutral-700">Departamento Técnico y Garantías</p>
                 <p className="text-neutral-600">{siteConfig.name} — Bolivia</p>
                 <p className="text-[11px] text-neutral-500">WhatsApp Oficial: +591 {siteConfig.contact.displayWhatsapp}</p>
               </div>
