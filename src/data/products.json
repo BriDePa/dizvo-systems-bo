@@ -810,7 +810,7 @@
           "productId": "ram-kingston-kvr16n11-8",
           "sku": "KVR16N11/8",
           "name": "8GB DDR3 1600MHz 240-Pin DIMM",
-          "price": 24000,
+          "price": 68400,
           "currency": "Bs.",
           "inventory": {
             "quantity": 10,
@@ -875,7 +875,7 @@
           "productId": "ram-kingston-kvr32s22s6-8",
           "sku": "KVR32S22S6/8",
           "name": "8GB DDR4 3200MHz 260-Pin SODIMM",
-          "price": 25000,
+          "price": 149600,
           "currency": "Bs.",
           "inventory": {
             "quantity": 10,
@@ -940,7 +940,7 @@
           "productId": "ssd-msi-spatium-s270-240gb",
           "sku": "MSI-S270-240GB",
           "name": "240GB SATA 2.5\" (500/400 MB/s)",
-          "price": 29000,
+          "price": 130000,
           "currency": "Bs.",
           "inventory": {
             "quantity": 10,
@@ -1005,7 +1005,7 @@
           "productId": "ssd-msi-spatium-s270-480gb",
           "sku": "MSI-S270-480GB",
           "name": "480GB SATA 2.5\" (500/450 MB/s)",
-          "price": 42000,
+          "price": 157300,
           "currency": "Bs.",
           "inventory": {
             "quantity": 10,
