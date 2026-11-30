@@ -11,9 +11,8 @@ export interface NavSection {
 // Fuente única de navegación para encabezado, menú móvil y enlaces
 export const shopLinks: NavItem[] = [
   { name: "Laptops", href: "/laptops" },
-  { name: "Computadoras", href: "/computadoras" },
   { name: "Componentes", href: "/componentes" },
-  { name: "Monitores", href: "/monitores" },
+  { name: "Impresoras", href: "/impresoras" },
   { name: "Periféricos", href: "/perifericos" },
 ]
 

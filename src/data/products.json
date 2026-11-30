@@ -12,37 +12,15 @@
       "order": 1
     },
     {
-      "id": "cat-computadoras",
-      "name": "Computadoras",
-      "slug": "computadoras",
-      "description": "Computadoras de escritorio armadas, estaciones de trabajo y PCs gaming.",
-      "image": {
-        "url": "/images/products/placeholder.svg",
-        "alt": "Computadoras"
-      },
-      "order": 2
-    },
-    {
       "id": "cat-componentes",
       "name": "Componentes",
       "slug": "componentes",
       "description": "Procesadores, tarjetas gráficas, memorias RAM, almacenamiento SSD y placas madre.",
       "image": {
-        "url": "/images/products/placeholder.svg",
+        "url": "/images/products/kingston-kvr32s22s6-8-1.jpg",
         "alt": "Componentes"
       },
-      "order": 3
-    },
-    {
-      "id": "cat-monitores",
-      "name": "Monitores",
-      "slug": "monitores",
-      "description": "Monitores gaming de alta frecuencia de refresco, paneles IPS, 2K y 4K para máxima productividad.",
-      "image": {
-        "url": "/images/products/placeholder.svg",
-        "alt": "Monitores"
-      },
-      "order": 4
+      "order": 2
     },
     {
       "id": "cat-perifericos",
@@ -50,10 +28,10 @@
       "slug": "perifericos",
       "description": "Teclados mecánicos, ratones de alta precisión, auriculares gamer y accesorios esenciales.",
       "image": {
-        "url": "/images/products/placeholder.svg",
-        "alt": "Periféricos"
+        "url": "/images/products/epson-powerlite-e24-1.jpg",
+        "alt": "Perif�ricos"
       },
-      "order": 5
+      "order": 4
     },
     {
       "id": "cat-impresoras",
@@ -64,7 +42,7 @@
         "url": "/images/products/epson-ecotank-l6370-1.jpg",
         "alt": "Impresoras Epson EcoTank"
       },
-      "order": 6
+      "order": 3
     }
   ],
   "products": [
@@ -484,288 +462,6 @@
             {
               "url": "/images/products/acer-nitro-v15-anv15-789j-1.jpg",
               "alt": "Acer Nitro V15 ANV15-51-789J"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "prod-pc-gamer",
-      "name": "PC Gamer Ensamblado Ryzen 7 7800X3D + RTX 4070 Ti",
-      "slug": "pc-gamer-ryzen-7-rtx-4070-ti",
-      "description": "El setup definitivo para 1440p y 4K: AMD Ryzen 7 7800X3D, RTX 4070 Ti Super 16GB, 32GB RAM DDR5 6000MHz, 2TB SSD NVMe Gen4.",
-      "body": "<p>Computadora armada y testeada profesionalmente por Dizvo Systems. Incluye refrigeración líquida de 360mm y fuente modular de 850W 80 Plus Gold.</p>",
-      "images": [
-        {
-          "url": "/images/products/placeholder.svg",
-          "alt": "PC Gamer Ensamblado"
-        }
-      ],
-      "status": "active",
-      "brandId": "brand-amd",
-      "categoryIds": [
-        "cat-computadoras"
-      ],
-      "tags": [
-        "computadora",
-        "pc gamer",
-        "ryzen",
-        "rtx 4070 ti",
-        "desktop"
-      ],
-      "rating": 5,
-      "reviewCount": 19,
-      "featured": false,
-      "createdAt": "2026-01-10T00:00:00.000Z",
-      "updatedAt": "2026-02-12T00:00:00.000Z",
-      "variants": [
-        {
-          "id": "var-pcg-1",
-          "productId": "prod-pc-gamer",
-          "sku": "PCG-R7-4070TI-32GB",
-          "name": "32GB RAM / 2TB SSD",
-          "price": 1520000,
-          "currency": "Bs.",
-          "inventory": {
-            "quantity": 6,
-            "trackInventory": true,
-            "allowBackorder": false
-          },
-          "options": [
-            {
-              "name": "Edición",
-              "value": "Negro Matte"
-            }
-          ],
-          "images": [
-            {
-              "url": "/images/products/placeholder.svg",
-              "alt": "PC Gamer Ryzen 7"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "prod-gpu-rtx4070s",
-      "name": "Tarjeta de Video NVIDIA GeForce RTX 4070 Super 12GB",
-      "slug": "tarjeta-de-video-nvidia-rtx-4070-super-12gb",
-      "description": "Arquitectura Ada Lovelace con trazado de rayos completo, DLSS 3.5 con generación de fotogramas y 12GB GDDR6X.",
-      "body": "<p>La GeForce RTX 4070 SUPER ofrece 7,168 núcleos CUDA y rendimiento líder para jugar en 1440p con los ajustes gráficos al máximo.</p>",
-      "images": [
-        {
-          "url": "/images/products/placeholder.svg",
-          "alt": "NVIDIA GeForce RTX 4070 Super"
-        }
-      ],
-      "status": "active",
-      "brandId": "brand-nvidia",
-      "categoryIds": [
-        "cat-componentes"
-      ],
-      "tags": [
-        "componentes",
-        "gpu",
-        "nvidia",
-        "rtx 4070 super"
-      ],
-      "rating": 4.9,
-      "reviewCount": 52,
-      "featured": false,
-      "createdAt": "2026-02-01T00:00:00.000Z",
-      "updatedAt": "2026-02-20T00:00:00.000Z",
-      "variants": [
-        {
-          "id": "var-gpu-4070s",
-          "productId": "prod-gpu-rtx4070s",
-          "sku": "GPU-NV-4070S-12G",
-          "name": "Edición Dual Fan 12GB",
-          "price": 495000,
-          "currency": "Bs.",
-          "inventory": {
-            "quantity": 18,
-            "trackInventory": true,
-            "allowBackorder": false
-          },
-          "options": [
-            {
-              "name": "Enfriamiento",
-              "value": "Doble Ventilador"
-            }
-          ],
-          "images": [
-            {
-              "url": "/images/products/placeholder.svg",
-              "alt": "RTX 4070 Super 12GB"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "prod-cpu-7800x3d",
-      "name": "Procesador AMD Ryzen 7 7800X3D (AM5)",
-      "slug": "procesador-amd-ryzen-7-7800x3d",
-      "description": "El procesador gaming número 1 del mundo. 8 núcleos, 16 hilos, arquitectura Zen 4 y 96MB de 3D V-Cache.",
-      "body": "<p>Con tecnología AMD 3D V-Cache, ofrece tasas de cuadros por segundo insuperables y una eficiencia energética extraordinaria.</p>",
-      "images": [
-        {
-          "url": "/images/products/placeholder.svg",
-          "alt": "AMD Ryzen 7 7800X3D"
-        }
-      ],
-      "status": "active",
-      "brandId": "brand-amd",
-      "categoryIds": [
-        "cat-componentes"
-      ],
-      "tags": [
-        "componentes",
-        "cpu",
-        "amd",
-        "ryzen 7"
-      ],
-      "rating": 5,
-      "reviewCount": 68,
-      "featured": false,
-      "createdAt": "2026-01-05T00:00:00.000Z",
-      "updatedAt": "2026-02-14T00:00:00.000Z",
-      "variants": [
-        {
-          "id": "var-cpu-7800x3d",
-          "productId": "prod-cpu-7800x3d",
-          "sku": "CPU-AMD-R7-7800X3D",
-          "name": "Box Socket AM5",
-          "price": 310000,
-          "currency": "Bs.",
-          "inventory": {
-            "quantity": 25,
-            "trackInventory": true,
-            "allowBackorder": false
-          },
-          "options": [
-            {
-              "name": "Empaque",
-              "value": "Box Original"
-            }
-          ],
-          "images": [
-            {
-              "url": "/images/products/placeholder.svg",
-              "alt": "AMD Ryzen 7 7800X3D"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "prod-monitor-asus-27",
-      "name": "Monitor Gaming ASUS TUF 27'' QHD 180Hz Fast IPS",
-      "slug": "monitor-gaming-asus-tuf-27-qhd-180hz",
-      "description": "Resolución 2560x1440 (2K), tiempo de respuesta de 1ms GtG, compatibilidad FreeSync y G-Sync, HDR10.",
-      "body": "<p>Panel Fast IPS con colores vívidos y ángulo de visión de 178°. Soporte totalmente ergonómico con ajuste de altura.</p>",
-      "images": [
-        {
-          "url": "/images/products/placeholder.svg",
-          "alt": "Monitor ASUS TUF 27"
-        }
-      ],
-      "status": "active",
-      "brandId": "brand-asus",
-      "categoryIds": [
-        "cat-monitores"
-      ],
-      "tags": [
-        "monitores",
-        "gaming",
-        "asus",
-        "qhd",
-        "180hz"
-      ],
-      "rating": 4.8,
-      "reviewCount": 39,
-      "featured": false,
-      "createdAt": "2026-01-12T00:00:00.000Z",
-      "updatedAt": "2026-02-16T00:00:00.000Z",
-      "variants": [
-        {
-          "id": "var-mon-asus27",
-          "productId": "prod-monitor-asus-27",
-          "sku": "MON-ASUS-VG27AQ3A",
-          "name": "27 Pulgadas QHD 180Hz",
-          "price": 210000,
-          "currency": "Bs.",
-          "inventory": {
-            "quantity": 10,
-            "trackInventory": true,
-            "allowBackorder": false
-          },
-          "options": [
-            {
-              "name": "Tamaño",
-              "value": "27 Pulgadas"
-            }
-          ],
-          "images": [
-            {
-              "url": "/images/products/placeholder.svg",
-              "alt": "Monitor ASUS TUF 27"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "prod-mouse-g502x",
-      "name": "Mouse Gamer Logitech G502 X LIGHTSPEED Inalámbrico",
-      "slug": "mouse-gamer-logitech-g502-x-lightspeed",
-      "description": "Switches híbridos óptico-mecánicos LIGHTFORCE, sensor HERO 25K de precisión submicrónica y batería de hasta 140 horas.",
-      "body": "<p>Rediseño del ratón gaming más popular del mundo: peso reducido a 89 gramos y rueda de modo dual.</p>",
-      "images": [
-        {
-          "url": "/images/products/placeholder.svg",
-          "alt": "Mouse Logitech G502 X"
-        }
-      ],
-      "status": "active",
-      "brandId": "brand-logitech",
-      "categoryIds": [
-        "cat-perifericos"
-      ],
-      "tags": [
-        "perifericos",
-        "mouse",
-        "logitech",
-        "inalambrico"
-      ],
-      "rating": 4.9,
-      "reviewCount": 57,
-      "featured": false,
-      "createdAt": "2026-01-10T00:00:00.000Z",
-      "updatedAt": "2026-02-11T00:00:00.000Z",
-      "variants": [
-        {
-          "id": "var-mouse-g502x",
-          "productId": "prod-mouse-g502x",
-          "sku": "MOU-LOG-G502X-BLK",
-          "name": "Negro Inalámbrico",
-          "price": 92000,
-          "currency": "Bs.",
-          "inventory": {
-            "quantity": 22,
-            "trackInventory": true,
-            "allowBackorder": false
-          },
-          "options": [
-            {
-              "name": "Color",
-              "value": "Negro"
-            }
-          ],
-          "images": [
-            {
-              "url": "/images/products/placeholder.svg",
-              "alt": "Logitech G502 X Negro"
             }
           ]
         }

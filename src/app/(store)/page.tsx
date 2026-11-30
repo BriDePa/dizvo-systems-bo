@@ -105,7 +105,7 @@ export default async function HomePage() {
             Ver todas &rarr;
           </Link>
         </div>
-        <div className="mt-6 sm:mt-8 grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 lg:grid-cols-5">
+        <div className="mt-6 sm:mt-8 grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-4">
           {categories.map((category) => (
             <Link key={category.id} href={`/${category.slug}`} className="group">
               <div className="relative aspect-square overflow-hidden rounded-xl bg-neutral-100 border border-neutral-200/80 transition-all duration-300 group-hover:shadow-md">
