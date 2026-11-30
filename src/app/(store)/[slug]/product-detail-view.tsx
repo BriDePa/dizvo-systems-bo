@@ -184,11 +184,15 @@ export function ProductDetailView({
             )}
           </div>
 
-          {/* Insignia destacada de garantía de 2 años */}
-          {product.tags.includes("garantia-2-anos") && (
+          {/* Insignia destacada de garantía */}
+          {(product.tags.includes("garantia-2-anos") || product.tags.includes("garantia-15-meses")) && (
             <div className="mt-3.5 flex items-center gap-2 rounded-xl bg-emerald-50 border border-emerald-200/90 px-3.5 py-2 text-xs sm:text-sm font-semibold text-emerald-950 w-fit">
               <ShieldCheck className="h-4 w-4 text-emerald-600 shrink-0" />
-              <span>Garantía Oficial de 2 Años de Fábrica</span>
+              <span>
+                {product.tags.includes("garantia-15-meses")
+                  ? "Garantía de 15 Meses"
+                  : "Garantía Oficial de 2 Años de Fábrica"}
+              </span>
             </div>
           )}
 

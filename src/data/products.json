@@ -775,8 +775,8 @@
       "id": "ram-kingston-kvr16n11-8",
       "name": "Memoria RAM Kingston ValueRAM 8GB DDR3 1600MHz DIMM (KVR16N11/8)",
       "slug": "kingston-kvr16n11-8",
-      "description": "Módulo de memoria para computadora de escritorio 1G x 64-Bit (8GB) DDR3-1600 CL11 SDRAM 2Rx8 PC3-12800. 240-Pin DIMM con contactos dorados y voltaje estándar JEDEC 1.5V.",
-      "body": "<h3>Especificaciones Técnicas Detalladas</h3><ul><li><strong>Modelo / Parte:</strong> KVR16N11/8 (Kingston ValueRAM)</li><li><strong>Capacidad:</strong> 8GB (1G x 64-Bit, 2Rx8)</li><li><strong>Tipo de Memoria:</strong> DDR3-1600 SDRAM (PC3-12800)</li><li><strong>Factor de Forma:</strong> 240-Pin DIMM (Escritorio / PC)</li><li><strong>Frecuencia:</strong> 1600 MHz (800 MHz fCK para 1600 Mb/seg/pin)</li><li><strong>Latencia CAS:</strong> CL11 (11-11-11 a 1.5V)</li><li><strong>Voltaje:</strong> 1.5V (Estándar JEDEC, VDDQ = 1.5V)</li><li><strong>Componentes:</strong> 16 chips FBGA de 512M x 8-bit</li><li><strong>Temperatura de Operación:</strong> 0 °C a +85 °C</li><li><strong>Temperatura de Almacenamiento:</strong> -55 °C a +100 °C</li><li><strong>Características Adicionales:</strong> Contactos chapados en oro, 8 bancos internos, calibración interna ZQ, On-Die Termination (ODT), PCB de 18.75mm o 30.00mm, clasificación UL 94 V-0.</li></ul><p><em>Entrega personal en puntos acordados y envíos asegurados a todo el país.</em></p>",
+      "description": "Módulo de memoria para computadora de escritorio 1G x 64-Bit (8GB) DDR3-1600 CL11 SDRAM 2Rx8 PC3-12800. 240-Pin DIMM con contactos dorados y voltaje estándar JEDEC 1.5V. Garantía de 15 meses.",
+      "body": "<div style=\"background-color: #ecfdf5; border: 1px solid #a7f3d0; border-radius: 12px; padding: 16px; margin-bottom: 24px;\"><h4 style=\"margin: 0; color: #065f46; font-size: 1.05rem; font-weight: 700;\">Garantía de 15 Meses Incluida</h4><p style=\"margin: 6px 0 0 0; color: #047857; font-size: 0.95rem; line-height: 1.5;\">Este módulo cuenta con <strong>15 meses de garantía</strong> con respaldo y soporte técnico directo en Dizvo Systems, superando el plazo mínimo de cobertura anual.</p></div><h3>Especificaciones Técnicas Detalladas</h3><ul><li><strong>Modelo / Parte:</strong> KVR16N11/8 (Kingston ValueRAM)</li><li><strong>Capacidad:</strong> 8GB (1G x 64-Bit, 2Rx8)</li><li><strong>Tipo de Memoria:</strong> DDR3-1600 SDRAM (PC3-12800)</li><li><strong>Factor de Forma:</strong> 240-Pin DIMM (Escritorio / PC)</li><li><strong>Frecuencia:</strong> 1600 MHz (800 MHz fCK para 1600 Mb/seg/pin)</li><li><strong>Latencia CAS:</strong> CL11 (11-11-11 a 1.5V)</li><li><strong>Voltaje:</strong> 1.5V (Estándar JEDEC, VDDQ = 1.5V)</li><li><strong>Componentes:</strong> 16 chips FBGA de 512M x 8-bit</li><li><strong>Temperatura de Operación:</strong> 0 °C a +85 °C</li><li><strong>Temperatura de Almacenamiento:</strong> -55 °C a +100 °C</li><li><strong>Características Adicionales:</strong> Contactos chapados en oro, 8 bancos internos, calibración interna ZQ, On-Die Termination (ODT), PCB de 18.75mm o 30.00mm, clasificación UL 94 V-0.</li><li><strong>Garantía:</strong> 15 meses de garantía con respaldo directo</li></ul><p><em>Entrega personal en puntos acordados y envíos asegurados a todo el país.</em></p>",
       "images": [
         {
           "url": "/images/products/kingston-kvr16n11-8-1.jpg",
@@ -796,7 +796,8 @@
         "1600mhz",
         "dimm",
         "kvr16n11/8",
-        "memoria"
+        "memoria",
+        "garantia-15-meses"
       ],
       "rating": 4.9,
       "reviewCount": 15,
@@ -820,6 +821,10 @@
             {
               "name": "Capacidad",
               "value": "8GB DDR3-1600"
+            },
+            {
+              "name": "Garantía",
+              "value": "15 Meses"
             }
           ],
           "images": [
@@ -835,8 +840,8 @@
       "id": "ram-kingston-kvr32s22s6-8",
       "name": "Memoria RAM Kingston ValueRAM 8GB DDR4 3200MHz SODIMM (KVR32S22S6/8)",
       "slug": "kingston-kvr32s22s6-8",
-      "description": "Módulo de memoria para laptop 1G x 64-Bit (8GB) DDR4-3200 CL22 SDRAM 1Rx16 PC4-3200. 260-Pin SODIMM con contactos dorados, bajo consumo a 1.2V y libre de halógenos (RoHS).",
-      "body": "<h3>Especificaciones Técnicas Detalladas</h3><ul><li><strong>Modelo / Parte:</strong> KVR32S22S6/8 (Kingston ValueRAM)</li><li><strong>Capacidad:</strong> 8GB (1G x 64-Bit, 1Rx16 Single-Rank)</li><li><strong>Tipo de Memoria:</strong> DDR4-3200 SDRAM (PC4-3200)</li><li><strong>Factor de Forma:</strong> 260-Pin SODIMM (Laptop / Mini PC)</li><li><strong>Frecuencia:</strong> 3200 MHz</li><li><strong>Latencia CAS:</strong> CL22 (22-22-22 a 1.2V)</li><li><strong>Voltaje:</strong> 1.2V Típico (VPP = 2.5V, VDDSPD = 2.2V a 3.6V)</li><li><strong>Componentes:</strong> 4 chips FBGA de 1G x 16-bit</li><li><strong>Temperatura de Operación:</strong> 0 °C a +85 °C</li><li><strong>Temperatura de Almacenamiento:</strong> -55 °C a +100 °C</li><li><strong>Características Adicionales:</strong> Low-power auto self refresh (LPASR), Data Bus Inversion (DBI), 8 bancos internos, altura PCB 30.00mm, RoHS Compliant y libre de halógenos.</li></ul><p><em>Entrega personal en puntos acordados y envíos asegurados a todo el país.</em></p>",
+      "description": "Módulo de memoria para laptop 1G x 64-Bit (8GB) DDR4-3200 CL22 SDRAM 1Rx16 PC4-3200. 260-Pin SODIMM con contactos dorados, bajo consumo a 1.2V y libre de halógenos (RoHS). Garantía de 15 meses.",
+      "body": "<div style=\"background-color: #ecfdf5; border: 1px solid #a7f3d0; border-radius: 12px; padding: 16px; margin-bottom: 24px;\"><h4 style=\"margin: 0; color: #065f46; font-size: 1.05rem; font-weight: 700;\">Garantía de 15 Meses Incluida</h4><p style=\"margin: 6px 0 0 0; color: #047857; font-size: 0.95rem; line-height: 1.5;\">Este módulo cuenta con <strong>15 meses de garantía</strong> con respaldo y soporte técnico directo en Dizvo Systems, superando el plazo mínimo de cobertura anual.</p></div><h3>Especificaciones Técnicas Detalladas</h3><ul><li><strong>Modelo / Parte:</strong> KVR32S22S6/8 (Kingston ValueRAM)</li><li><strong>Capacidad:</strong> 8GB (1G x 64-Bit, 1Rx16 Single-Rank)</li><li><strong>Tipo de Memoria:</strong> DDR4-3200 SDRAM (PC4-3200)</li><li><strong>Factor de Forma:</strong> 260-Pin SODIMM (Laptop / Mini PC)</li><li><strong>Frecuencia:</strong> 3200 MHz</li><li><strong>Latencia CAS:</strong> CL22 (22-22-22 a 1.2V)</li><li><strong>Voltaje:</strong> 1.2V Típico (VPP = 2.5V, VDDSPD = 2.2V a 3.6V)</li><li><strong>Componentes:</strong> 4 chips FBGA de 1G x 16-bit</li><li><strong>Temperatura de Operación:</strong> 0 °C a +85 °C</li><li><strong>Temperatura de Almacenamiento:</strong> -55 °C a +100 °C</li><li><strong>Características Adicionales:</strong> Low-power auto self refresh (LPASR), Data Bus Inversion (DBI), 8 bancos internos, altura PCB 30.00mm, RoHS Compliant y libre de halógenos.</li><li><strong>Garantía:</strong> 15 meses de garantía con respaldo directo</li></ul><p><em>Entrega personal en puntos acordados y envíos asegurados a todo el país.</em></p>",
       "images": [
         {
           "url": "/images/products/kingston-kvr32s22s6-8-1.jpg",
@@ -856,7 +861,8 @@
         "3200mhz",
         "sodimm",
         "laptop",
-        "kvr32s22s6/8"
+        "kvr32s22s6/8",
+        "garantia-15-meses"
       ],
       "rating": 4.9,
       "reviewCount": 22,
@@ -880,6 +886,10 @@
             {
               "name": "Capacidad",
               "value": "8GB DDR4-3200"
+            },
+            {
+              "name": "Garantía",
+              "value": "15 Meses"
             }
           ],
           "images": [
@@ -895,8 +905,8 @@
       "id": "ssd-msi-spatium-s270-240gb",
       "name": "Unidad SSD MSI SPATIUM S270 SATA 2.5\" 240GB",
       "slug": "msi-spatium-s270-240gb",
-      "description": "Disco de estado sólido MSI SPATIUM S270 de 240GB formato 2.5\" SATA III 6Gbps. Controlador PHISON S11, memoria 3D NAND, lectura hasta 500 MB/s y escritura hasta 400 MB/s. 3 años de garantía.",
-      "body": "<h3>Especificaciones Técnicas Detalladas</h3><ul><li><strong>Modelo:</strong> SPATIUM S270 SATA 2.5\"</li><li><strong>Capacidad:</strong> 240GB</li><li><strong>Controlador:</strong> PHISON S11</li><li><strong>Memoria Flash:</strong> 3D NAND</li><li><strong>Factor de Forma e Interfaz:</strong> SATA 2.5\" / SATA III 6Gbps (compatible con SATA II y SATA I)</li><li><strong>Lectura Secuencial:</strong> Hasta 500 MB/s</li><li><strong>Escritura Secuencial:</strong> Hasta 400 MB/s</li><li><strong>Lectura / Escritura Aleatoria 4KB:</strong> Hasta 50K IOPS / 80K IOPS</li><li><strong>Consumo Máximo / Reposo:</strong> 1.7W / 325mW (DEVSLP 4.9mW)</li><li><strong>Resistencia (TBW) y MTBF:</strong> 110 TBW | Hasta 2,000,000 horas</li><li><strong>Temperaturas:</strong> Operación 0°C – 70°C | Almacenamiento -40°C – 85°C</li><li><strong>Dimensiones:</strong> 100.20mm (L) x 69.85mm (A) x 7.00mm (Al)</li><li><strong>Funciones Avanzadas:</strong> TRIM, SMART, algoritmo LDPC ECC, Over-Provision</li><li><strong>Garantía:</strong> 3 años limitada (o cobertura máxima TBW)</li></ul><p><em>Entrega personal en puntos acordados y envíos asegurados a todo el país.</em></p>",
+      "description": "Disco de estado sólido MSI SPATIUM S270 de 240GB formato 2.5\" SATA III 6Gbps. Controlador PHISON S11, memoria 3D NAND, lectura hasta 500 MB/s y escritura hasta 400 MB/s. Garantía de 15 meses.",
+      "body": "<div style=\"background-color: #ecfdf5; border: 1px solid #a7f3d0; border-radius: 12px; padding: 16px; margin-bottom: 24px;\"><h4 style=\"margin: 0; color: #065f46; font-size: 1.05rem; font-weight: 700;\">Garantía de 15 Meses Incluida</h4><p style=\"margin: 6px 0 0 0; color: #047857; font-size: 0.95rem; line-height: 1.5;\">Este módulo cuenta con <strong>15 meses de garantía</strong> con respaldo y soporte técnico directo en Dizvo Systems, superando el plazo mínimo de cobertura anual.</p></div><h3>Especificaciones Técnicas Detalladas</h3><ul><li><strong>Modelo:</strong> SPATIUM S270 SATA 2.5\"</li><li><strong>Capacidad:</strong> 240GB</li><li><strong>Controlador:</strong> PHISON S11</li><li><strong>Memoria Flash:</strong> 3D NAND</li><li><strong>Factor de Forma e Interfaz:</strong> SATA 2.5\" / SATA III 6Gbps (compatible con SATA II y SATA I)</li><li><strong>Lectura Secuencial:</strong> Hasta 500 MB/s</li><li><strong>Escritura Secuencial:</strong> Hasta 400 MB/s</li><li><strong>Lectura / Escritura Aleatoria 4KB:</strong> Hasta 50K IOPS / 80K IOPS</li><li><strong>Consumo Máximo / Reposo:</strong> 1.7W / 325mW (DEVSLP 4.9mW)</li><li><strong>Resistencia (TBW) y MTBF:</strong> 110 TBW | Hasta 2,000,000 horas</li><li><strong>Temperaturas:</strong> Operación 0°C – 70°C | Almacenamiento -40°C – 85°C</li><li><strong>Dimensiones:</strong> 100.20mm (L) x 69.85mm (A) x 7.00mm (Al)</li><li><strong>Funciones Avanzadas:</strong> TRIM, SMART, algoritmo LDPC ECC, Over-Provision</li><li><strong>Garantía:</strong> 15 meses de garantía con respaldo directo</li></ul><p><em>Entrega personal en puntos acordados y envíos asegurados a todo el país.</em></p>",
       "images": [
         {
           "url": "/images/products/msi-spatium-s270-1.jpg",
@@ -916,7 +926,8 @@
         "240gb",
         "sata",
         "almacenamiento",
-        "disco"
+        "disco",
+        "garantia-15-meses"
       ],
       "rating": 4.8,
       "reviewCount": 11,
@@ -940,6 +951,10 @@
             {
               "name": "Capacidad",
               "value": "240GB"
+            },
+            {
+              "name": "Garantía",
+              "value": "15 Meses"
             }
           ],
           "images": [
@@ -955,8 +970,8 @@
       "id": "ssd-msi-spatium-s270-480gb",
       "name": "Unidad SSD MSI SPATIUM S270 SATA 2.5\" 480GB",
       "slug": "msi-spatium-s270-480gb",
-      "description": "Disco de estado sólido MSI SPATIUM S270 de 480GB formato 2.5\" SATA III 6Gbps. Controlador PHISON S11, memoria 3D NAND, lectura hasta 500 MB/s y escritura hasta 450 MB/s. 3 años de garantía.",
-      "body": "<h3>Especificaciones Técnicas Detalladas</h3><ul><li><strong>Modelo:</strong> SPATIUM S270 SATA 2.5\"</li><li><strong>Capacidad:</strong> 480GB</li><li><strong>Controlador:</strong> PHISON S11</li><li><strong>Memoria Flash:</strong> 3D NAND</li><li><strong>Factor de Forma e Interfaz:</strong> SATA 2.5\" / SATA III 6Gbps (compatible con SATA II y SATA I)</li><li><strong>Lectura Secuencial:</strong> Hasta 500 MB/s</li><li><strong>Escritura Secuencial:</strong> Hasta 450 MB/s</li><li><strong>Lectura / Escritura Aleatoria 4KB:</strong> Hasta 55K IOPS / 80K IOPS</li><li><strong>Consumo Máximo / Reposo:</strong> 2.0W / 335mW (DEVSLP 4.9mW)</li><li><strong>Resistencia (TBW) y MTBF:</strong> 250 TBW | Hasta 2,000,000 horas</li><li><strong>Temperaturas:</strong> Operación 0°C – 70°C | Almacenamiento -40°C – 85°C</li><li><strong>Dimensiones:</strong> 100.20mm (L) x 69.85mm (A) x 7.00mm (Al)</li><li><strong>Funciones Avanzadas:</strong> TRIM, SMART, algoritmo LDPC ECC, Over-Provision</li><li><strong>Garantía:</strong> 3 años limitada (o cobertura máxima TBW)</li></ul><p><em>Entrega personal en puntos acordados y envíos asegurados a todo el país.</em></p>",
+      "description": "Disco de estado sólido MSI SPATIUM S270 de 480GB formato 2.5\" SATA III 6Gbps. Controlador PHISON S11, memoria 3D NAND, lectura hasta 500 MB/s y escritura hasta 450 MB/s. Garantía de 15 meses.",
+      "body": "<div style=\"background-color: #ecfdf5; border: 1px solid #a7f3d0; border-radius: 12px; padding: 16px; margin-bottom: 24px;\"><h4 style=\"margin: 0; color: #065f46; font-size: 1.05rem; font-weight: 700;\">Garantía de 15 Meses Incluida</h4><p style=\"margin: 6px 0 0 0; color: #047857; font-size: 0.95rem; line-height: 1.5;\">Este módulo cuenta con <strong>15 meses de garantía</strong> con respaldo y soporte técnico directo en Dizvo Systems, superando el plazo mínimo de cobertura anual.</p></div><h3>Especificaciones Técnicas Detalladas</h3><ul><li><strong>Modelo:</strong> SPATIUM S270 SATA 2.5\"</li><li><strong>Capacidad:</strong> 480GB</li><li><strong>Controlador:</strong> PHISON S11</li><li><strong>Memoria Flash:</strong> 3D NAND</li><li><strong>Factor de Forma e Interfaz:</strong> SATA 2.5\" / SATA III 6Gbps (compatible con SATA II y SATA I)</li><li><strong>Lectura Secuencial:</strong> Hasta 500 MB/s</li><li><strong>Escritura Secuencial:</strong> Hasta 450 MB/s</li><li><strong>Lectura / Escritura Aleatoria 4KB:</strong> Hasta 55K IOPS / 80K IOPS</li><li><strong>Consumo Máximo / Reposo:</strong> 2.0W / 335mW (DEVSLP 4.9mW)</li><li><strong>Resistencia (TBW) y MTBF:</strong> 250 TBW | Hasta 2,000,000 horas</li><li><strong>Temperaturas:</strong> Operación 0°C – 70°C | Almacenamiento -40°C – 85°C</li><li><strong>Dimensiones:</strong> 100.20mm (L) x 69.85mm (A) x 7.00mm (Al)</li><li><strong>Funciones Avanzadas:</strong> TRIM, SMART, algoritmo LDPC ECC, Over-Provision</li><li><strong>Garantía:</strong> 15 meses de garantía con respaldo directo</li></ul><p><em>Entrega personal en puntos acordados y envíos asegurados a todo el país.</em></p>",
       "images": [
         {
           "url": "/images/products/msi-spatium-s270-1.jpg",
@@ -976,7 +991,8 @@
         "480gb",
         "sata",
         "almacenamiento",
-        "disco"
+        "disco",
+        "garantia-15-meses"
       ],
       "rating": 4.9,
       "reviewCount": 19,
@@ -1000,6 +1016,10 @@
             {
               "name": "Capacidad",
               "value": "480GB"
+            },
+            {
+              "name": "Garantía",
+              "value": "15 Meses"
             }
           ],
           "images": [
