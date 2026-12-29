@@ -12,6 +12,17 @@
       "order": 1
     },
     {
+      "id": "cat-computadoras",
+      "name": "Computadoras",
+      "slug": "computadoras",
+      "description": "Computadoras de escritorio armadas, estaciones de trabajo y equipos completos listos para oficina y producción.",
+      "image": {
+        "url": "/images/products/pc-intel-core-i5-14400-32gb-1.jpg",
+        "alt": "Computadoras de escritorio Dizvo Systems"
+      },
+      "order": 2
+    },
+    {
       "id": "cat-componentes",
       "name": "Componentes",
       "slug": "componentes",
@@ -20,18 +31,7 @@
         "url": "/images/products/kingston-kvr32s22s6-8-1.jpg",
         "alt": "Componentes"
       },
-      "order": 2
-    },
-    {
-      "id": "cat-perifericos",
-      "name": "Periféricos",
-      "slug": "perifericos",
-      "description": "Teclados mecánicos, ratones de alta precisión, auriculares gamer y accesorios esenciales.",
-      "image": {
-        "url": "/images/products/epson-powerlite-e24-1.jpg",
-        "alt": "Perif�ricos"
-      },
-      "order": 4
+      "order": 3
     },
     {
       "id": "cat-impresoras",
@@ -42,10 +42,119 @@
         "url": "/images/products/epson-ecotank-l6370-1.jpg",
         "alt": "Impresoras Epson EcoTank"
       },
-      "order": 3
+      "order": 4
+    },
+    {
+      "id": "cat-perifericos",
+      "name": "Periféricos",
+      "slug": "perifericos",
+      "description": "Teclados mecánicos, ratones de alta precisión, auriculares gamer y accesorios esenciales.",
+      "image": {
+        "url": "/images/products/epson-powerlite-e24-1.jpg",
+        "alt": "Periféricos"
+      },
+      "order": 5
     }
   ],
   "products": [
+    {
+      "id": "pc-intel-core-i5-14400-32gb",
+      "name": "Computador de Escritorio Intel Core i5-14400 (32GB RAM + 512GB NVMe)",
+      "slug": "pc-intel-core-i5-14400-32gb",
+      "description": "Equipo de escritorio de alto rendimiento con procesador Intel Core i5 de 14ª generación (10 núcleos, 20MB caché), 32GB RAM DDR4 3200MHz, SSD 512GB M.2 NVMe y fuente de 850W. Incluye 2 años de garantía oficial.",
+      "body": "<div style=\"background-color: #ecfdf5; border: 1px solid #a7f3d0; border-radius: 12px; padding: 16px; margin-bottom: 24px;\"><h4 style=\"margin: 0; color: #065f46; font-size: 1.05rem; font-weight: 700;\">Garantía Oficial de 2 Años Incluida</h4><p style=\"margin: 6px 0 0 0; color: #047857; font-size: 0.95rem; line-height: 1.5;\">Este computador de escritorio cuenta con <strong>2 años de garantía</strong> con respaldo y soporte técnico directo en Dizvo Systems.</p></div><h3>Especificaciones Técnicas Detalladas</h3><ul><li><strong>Garantía:</strong> 2 años de garantía</li><li><strong>Procesador (CPU):</strong> Intel Core i5-14400 (14ª Generación, 10 núcleos, 20MB caché, gráficos integrados UHD Graphics) — País de origen: Malasia</li><li><strong>Tarjeta Madre:</strong> ASRock H610M/AC — Socket LGA 1700 compatible con Intel Core 14ª Gen., DDR4, Slot PCIe 4.0, SATA 5.0Gb/s, USB 2.0/3.0, HDMI, Audio y Red LAN Gigabit 10/100/1000 integrados</li><li><strong>Memoria RAM:</strong> 32 GB DDR4 3200MHz — HyperX (HX432C16FB3/16)</li><li><strong>Almacenamiento (SSD):</strong> 512 GB M.2 PCIe Gen3 x4 NVMe SSD — Apacer (AS2280P4X)</li><li><strong>Case y Fuente:</strong> Gabinete resistente con coolers y fuente de alimentación de 850W — CRONEX PLUS MINI COMBO</li><li><strong>Mouse y Accesorios Incluidos:</strong> Mouse óptico USB, parlantes y pad mouse — CRONEX PLUS MINI COMBO</li><li><strong>Cortapicos:</strong> FORZA PS-001B</li><li><strong>Monitor (Opcional en Combo Completo):</strong> Samsung S27D300GAL 27\" LED Full HD (reducción de luz azul / antiparpadeo, ahorro de energía, entrada HDMI y cable de conexión/energía incluido) — País de origen: Vietnam</li><li><strong>Teclado (Opcional en Combo Completo):</strong> Teclado multimedia en español — CRONEX PLUS MINI COMBO</li></ul><p><em>Entrega personal en puntos acordados y envíos asegurados a todo el país.</em></p>",
+      "images": [
+        {
+          "url": "/images/products/pc-intel-core-i5-14400-32gb-1.jpg",
+          "alt": "Computador de Escritorio Intel Core i5-14400 32GB RAM"
+        }
+      ],
+      "status": "active",
+      "brandId": "brand-intel",
+      "categoryIds": [
+        "cat-computadoras"
+      ],
+      "tags": [
+        "computadora",
+        "escritorio",
+        "pc",
+        "intel",
+        "core i5",
+        "i5-14400",
+        "14va gen",
+        "32gb",
+        "ssd",
+        "nvme",
+        "asrock",
+        "samsung",
+        "garantia-2-anos"
+      ],
+      "rating": 4.9,
+      "reviewCount": 10,
+      "featured": true,
+      "createdAt": "2026-12-29T00:00:00.000Z",
+      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "variants": [
+        {
+          "id": "var-pc-i5-14400-base",
+          "productId": "pc-intel-core-i5-14400-32gb",
+          "sku": "DZ-PC-I5-14400-32G",
+          "name": "PC Core i5-14400 / 32GB RAM / 512GB NVMe (Garantía 2 Años)",
+          "price": 1342000,
+          "currency": "Bs.",
+          "inventory": {
+            "quantity": 13,
+            "trackInventory": true,
+            "allowBackorder": false
+          },
+          "options": [
+            {
+              "name": "Configuración",
+              "value": "Solo PC + Accesorios"
+            },
+            {
+              "name": "Garantía",
+              "value": "2 Años"
+            }
+          ],
+          "images": [
+            {
+              "url": "/images/products/pc-intel-core-i5-14400-32gb-1.jpg",
+              "alt": "Computador de Escritorio Intel Core i5-14400"
+            }
+          ]
+        },
+        {
+          "id": "var-pc-i5-14400-combo",
+          "productId": "pc-intel-core-i5-14400-32gb",
+          "sku": "DZ-PC-I5-14400-COMBO",
+          "name": "Equipo Completo (+ Monitor Samsung 27\" FHD + Teclado)",
+          "price": 1772000,
+          "currency": "Bs.",
+          "inventory": {
+            "quantity": 13,
+            "trackInventory": true,
+            "allowBackorder": false
+          },
+          "options": [
+            {
+              "name": "Configuración",
+              "value": "Combo con Monitor 27\" + Teclado"
+            },
+            {
+              "name": "Garantía",
+              "value": "2 Años"
+            }
+          ],
+          "images": [
+            {
+              "url": "/images/products/pc-intel-core-i5-14400-32gb-1.jpg",
+              "alt": "Equipo Completo Intel Core i5-14400 con Monitor Samsung 27"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "impresora-epson-ecotank-l6370",
       "name": "Epson EcoTank L6370 Multifuncional (Dúplex + ADF + Wi-Fi / Red)",
@@ -982,6 +1091,12 @@
       "name": "UGREEN",
       "slug": "ugreen",
       "description": "Accesorios tecnológicos de conectividad, presentación y productividad profesional."
+    },
+    {
+      "id": "brand-intel",
+      "name": "Intel",
+      "slug": "intel",
+      "description": "Procesadores de alto rendimiento Intel Core de última generación para escritorio y portátiles."
     }
   ]
 }
